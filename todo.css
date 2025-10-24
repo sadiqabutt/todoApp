@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.4s ease;
+  background: url('https://img.freepik.com/premium-photo/abstract-colorful-waves-particles_332679-2574.jpg') no-repeat center/cover;
+  color:white;
+}
+
+body.light-mode {
+  background: url('https://png.pngtree.com/background/20250109/original/pngtree-holographic-pastel-colored-background-picture-image_16062015.jpg') no-repeat center/cover;
+  color: #222;
+}
+
+.container {
+  width: 600px; 
+  padding: 80px;
+  margin: 0 auto;
+}
+
+.todo-app {
+  background: rgba(0, 0, 0, 0.4);
+  border: 3px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  box-shadow: 0 0 100px rgba(0, 0, 0, 0.5);
+  transition: all 0.4s ease;
+}
+
+body.light-mode .todo-app {
+ background: url('https://img.freepik.com/free-vector/abstract-blur-pink-blue-gradient-background-design_53876-120257.jpg?w=360') no-repeat center/cover;
+  border: 3px solid rgba(0, 0, 0, 0.1);
+  color: #222;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+}
+
+.todo-app h1 {
+  font-size: 2rem;
+}
+
+.input-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px 17px;
+  font-size: 1.1rem;
+  border: none;
+  outline: none;
+  border-radius: 22px;
+  background: rgba(255, 194, 209, 0.3);
+  color: #dbdbdb;
+  transition: all 0.4s ease;
+}
+
+.input-area input::placeholder {
+  color: #bcbcbc;
+}
+
+body.light-mode .input-area input {
+  background: rgba(0, 0, 0, 0.05);
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.input-area button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  margin-left: 10px;
+  padding: 8px 15px;
+  color: #fff;
+  font-size: 1.1rem;
+  background: rgba(255, 194, 209, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.input-area button:hover {
+  transform: scale(1.1);
+  background: #ff6f91;
+}
+
+body.light-mode .input-area button {
+  background: rgba(0, 0, 0, 0.05);
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+#task-list li {
+  list-style: none;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  transition: all 0.4s ease;
+}
+
+body.light-mode #task-list li {
+  background: rgba(0, 0, 0, 0.05);
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+#task-list li button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  background: rgb(84, 213, 215);
+  transition: background 0.3s ease;
+}
+
+#task-list li button:hover {
+  background: #ff3e6c;
+}
+
+.empty-image {
+  display: none;
+  max-width: 100%;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+#theme-toggle-btn {
+  align-self: flex-end;
+  padding: 5px 10px;
+  cursor: pointer;
+  background: rgba(255, 194, 209, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+body.light-mode #theme-toggle-btn {
+  background: rgba(0, 0, 0, 0.05);
+  color: #333;
+  border: 1px solid #ccc;
+}
